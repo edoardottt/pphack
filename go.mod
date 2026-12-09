@@ -3,7 +3,7 @@ module github.com/edoardottt/pphack
 go 1.26.0
 
 require (
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/chromedp v0.24.1
 	github.com/edoardottt/golazy v0.1.4
 	github.com/projectdiscovery/goflags v0.2.2
 	github.com/projectdiscovery/gologger v1.1.77
