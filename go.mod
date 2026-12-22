@@ -3,11 +3,11 @@ module github.com/edoardottt/pphack
 go 1.26.0
 
 require (
-	github.com/chromedp/chromedp v0.24.1
+	github.com/chromedp/chromedp v0.24.8
 	github.com/edoardottt/golazy v0.1.4
-	github.com/projectdiscovery/goflags v0.2.3
-	github.com/projectdiscovery/gologger v1.1.77
-	github.com/projectdiscovery/utils v0.11.17
+	github.com/projectdiscovery/goflags v0.2.5
+	github.com/projectdiscovery/gologger v1.1.78
+	github.com/projectdiscovery/utils v0.12.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/ratelimit v0.3.1
 )
@@ -16,7 +16,7 @@ require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/benbjohnson/clock v1.3.5 // indirect
-	github.com/chromedp/cdproto v0.160.12
+	github.com/chromedp/cdproto v0.161.4
 	github.com/cnf/structhash v0.0.0-20250313080605-df4c6cc74a9a // indirect
 	github.com/djherbis/times v1.6.0 // indirect
 	github.com/ebitengine/purego v0.11.2 // indirect
@@ -45,7 +45,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
 	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.47.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
