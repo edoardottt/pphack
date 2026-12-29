@@ -4,8 +4,8 @@ github.com/aymerick/douceur v0.2.0 h1:Mv+mAeH1Q+n9Fr+oyamOlAkUNPWPlA8PPGR0QAaYuP
 github.com/aymerick/douceur v0.2.0/go.mod h1:wlT5vV2O3h55X9m7iVYN0TBM0NH/MmbLnd30/FjWUq4=
 github.com/benbjohnson/clock v1.3.5 h1:VvXlSJBzZpA/zum6Sj74hxwYI2DIxRWuNIoXAzHZz5o=
 github.com/benbjohnson/clock v1.3.5/go.mod h1:J11/hYXuz8f4ySSvYwY0FKfm+ezbsZBKZxNJlLklBHA=
-github.com/chromedp/cdproto v0.161.4 h1:lMWsyz5BfEN/fIbwBHOkHADTTslpwDRfpB6aflCzgEs=
-github.com/chromedp/cdproto v0.161.4/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
+github.com/chromedp/cdproto v0.162.4 h1:pIPQK4mx0gYiPrFC+zibSTO+iRKNYgUTwlUz3lQ2Z0Y=
+github.com/chromedp/cdproto v0.162.4/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
 github.com/chromedp/chromedp v0.24.8 h1:4G5nbRfAwyd77xBn9W0xstMOBUlWjzeE6q6APQDmKjg=
 github.com/chromedp/chromedp v0.24.8/go.mod h1:hbK42YeL5ZGITwaX49ro9A1DEWaE3wIPkcHvkKv9Kfo=
 github.com/cnf/structhash v0.0.0-20250313080605-df4c6cc74a9a h1:Ohw57yVY2dBTt+gsC6aZdteyxwlxfbtgkFEMTEkwgSw=
@@ -54,10 +54,10 @@ github.com/projectdiscovery/blackrock v0.0.4 h1:xFqk3gqbLDfJuqfpTer+rtwz3q7JLnz/
 github.com/projectdiscovery/blackrock v0.0.4/go.mod h1:ANUtjDfaVrqB453bzToU+YB4cUbvBRpLvEwoWIwlTss=
 github.com/projectdiscovery/goflags v0.2.5 h1:w9Y3PQS1e0A7+GqdnJ+D/BalFfTvHTZzxwadLy4vSRk=
 github.com/projectdiscovery/goflags v0.2.5/go.mod h1:2S18AoVEC/hhXQvX6UPCj1fzM/pgI1rRuspH6PIsf+A=
-github.com/projectdiscovery/gologger v1.1.78 h1:cAd2YFb6D9ldj4IjNY66QeNi61HyOZoa6SaDXrDV7mE=
-github.com/projectdiscovery/gologger v1.1.78/go.mod h1:8HP9RTUOciVhkR3GdevFuzuk0teGrAYEPr31HxFS27U=
-github.com/projectdiscovery/utils v0.12.0 h1:C+aNE9I1FQkRSPjeCcsSp8g0cNpmO9stT0H/dLqeI1A=
-github.com/projectdiscovery/utils v0.12.0/go.mod h1:igOy3iQbs39amFkuMyqYrV9mldXcqt+kUrzr4JEdZtc=
+github.com/projectdiscovery/gologger v1.1.80 h1:6p+cg3Kw9Y3BS22HW63jlOUQ3GiYgaMDKZ02PmvEmbs=
+github.com/projectdiscovery/gologger v1.1.80/go.mod h1:NbKMqx/EtveQxkQyDPCWteNwFFPdISgrQ0EOl/ax+0U=
+github.com/projectdiscovery/utils v0.12.2 h1:1QQdKgJn2MZ7qp4Liry9mfK4fsAj6uP55NCTBohg9q8=
+github.com/projectdiscovery/utils v0.12.2/go.mod h1:Ak/wyTMnCloIX4p5LWiIBuQH9ZKaxrqPNnbeNlXoQOw=
 github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d h1:hrujxIzL1woJ7AwssoOcM/tq5JjjG2yYOc8odClEiXA=
 github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d/go.mod h1:uugorj2VCxiV1x+LzaIdVa9b4S4qGAcH6cbhh4qVxOU=
 github.com/shirou/gopsutil/v4 v4.26.9 h1:CaBo/hBFqvlJoLvAQEKdHdf5GD97/MN2ACfyv63+2Ig=
